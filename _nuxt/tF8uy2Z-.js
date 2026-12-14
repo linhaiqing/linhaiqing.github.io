@@ -1,0 +1,1 @@
+import{D as e,_ as t,b as n,mt as r,xt as i}from"./Ib1jYPSS.js";import{n as a,t as o}from"./Cvi_Hcij.js";import{t as s}from"./BDNMzG2s.js";var c={},l={class:`flex flex-col min-h-screen bg-zinc-50`},u={class:`flex-grow`};function d(s,c){let d=a,f=o;return r(),n(`div`,l,[e(d),t(`main`,u,[i(s.$slots,`default`)]),e(f)])}var f=s(c,[[`render`,d]]);export{f as default};
