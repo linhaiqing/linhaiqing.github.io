@@ -1,0 +1,6 @@
+# SPA 路由回退：存在的文件/目录直接访问，其余前端路由一律交给 index.html
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+RewriteRule ^ index.html [L]
