@@ -1,1 +1,1 @@
-import{b as e,mt as t,xt as n}from"./Ib1jYPSS.js?v=2026121905";import{t as r}from"./BDNMzG2s.js?v=2026121905";var i={},a={class:`min-h-0 bg-white`};function o(r,i){return t(),e(`div`,a,[n(r.$slots,`default`)])}var s=r(i,[[`render`,o]]);export{s as default};
+import{b as e,mt as t,xt as n}from"./Ib1jYPSS.js?v=2026121906";import{t as r}from"./BDNMzG2s.js?v=2026121906";var i={},a={class:`min-h-0 bg-white`};function o(r,i){return t(),e(`div`,a,[n(r.$slots,`default`)])}var s=r(i,[[`render`,o]]);export{s as default};
